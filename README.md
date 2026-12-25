@@ -4,7 +4,7 @@
 坚持写周刊是一件非常不容易的事o(╥﹏╥)o。如果您从下述周刊中收获了乐趣，欢迎推荐给其他朋友，让更多人能看到这些文章，也让周刊作者有动力继续创作下去ღ( ´･ᴗ･` )比心。
 
 ## 状态
-- 活跃源: 18
+- 活跃源: 19
 - 停更源: 10
 
 ## 列表
@@ -24,6 +24,7 @@
 | BestBlogs精选 | AI 精选文章推荐 | 免费 | [link](https://www.bestblogs.dev/newsletter) | [rss](https://www.bestblogs.dev/feeds/rss/newsletter) |
 | AIHOT 周报 | 按栏目回顾一周值得关注的 AI 模型、产品、研究与行业动态。 | 免费 | [link](https://aihot.news/weekly) | [rss](https://aihot.news/feed/weekly.xml) |
 | 代码之外周刊 | 代码可以构建世界，但生活中的乐趣远不止于此。 | 免费 | [link](https://wmyskxz.cn/) | [rss](https://wmyskxz.cn/atom.xml) |
+| 灵感电波 | 每周五，董双赫挑五篇好文章，讲清里面最有意思的发现。 | 免费 | [link](https://www.linggandianbo.com/) | [rss](https://www.linggandianbo.com/tag/newsletter/rss/) |
 | AIGC Weekly | 主要介绍上周AIGC领域发布的一些产品以及值得关注的研究成果 | 付费 | [link](https://quaily.com/op7418) | [rss](https://quail.ink/op7418/feed/atom) |
 | Python潮流周刊 | 由 Python猫 出品，每周从 400+ 中英文信息源中精选 12 篇文章、12 个开源项目与热门讨论。 | 付费 | [link](https://weekly.pythoncat.top/) | [rss](https://weekly.pythoncat.top/rss.xml) |
 | 独立开发变现周刊 | 分享独立开发、产品变现相关内容 | 免费 | [link](https://www.ezindie.com/weekly) | [rss](https://www.ezindie.com/feed/rss.xml) |
